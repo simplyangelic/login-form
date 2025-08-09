@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body class="theme-blue">
+    <button class="theme-toggle" id="themeToggle">🌑</button>
+    <div class="container">
+        <h2>Sign In</h2>
+        <form>
+            <input type="text" placeholder="Username" required>
+            <div class="password-wrapper">
+                <input type="password" placeholder="Password" id="signinPassword" required>
+                <span class="toggle-password" onclick="togglePassword('signinPassword')">👁</span>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <div class="links">
+            Don't have an account?
+            <a href="signup.html" class="inline-btn">Sign Up</a>
+            <br><br>
+            Go back to portal?
+            <a href="index.html" class="inline-btn portal">Portal</a>
+        </div>
+    </div>
+    <script src="src/script.js"></script>
+</body>
+</html>

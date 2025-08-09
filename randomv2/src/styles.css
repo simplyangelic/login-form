@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+    --bg-color: #0d1117;
+    --box-color: rgba(17, 25, 40, 0.85);
+    --text-color: #fff;
+    --accent: #ffffff;
+    --input-bg: #1c1f26;
+    --input-border: #2d3748;
+}
+
+body.light-mode {
+    --bg-color: #f0f2f5;
+    --box-color: rgba(255, 255, 255, 0.85);
+    --text-color: #000;
+    --input-bg: #fff;
+    --input-border: #ccc;
+}
+
+body.theme-red {
+    --accent: #00aaff;
+}
+
+body.theme-blue {
+    --accent: #00aaff;
+}
+
+body.theme-purple {
+    --accent: #b44bff;
+}
+
+body {
+    margin: 0;
+    font-family: 'JetBrains Mono', monospace;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--box-color);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--accent);
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.portal-container {
+    max-width: 400px;
+    margin: 80px auto;
+    background: var(--box-color);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.portal-container::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    background: linear-gradient(135deg, #00aaff, #b44bff);
+    filter: blur(25px);
+    border-radius: 16px;
+    z-index: -1;
+}
+
+.container {
+    max-width: 400px;
+    margin: 80px auto;
+    background: var(--box-color);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 0 25px var(--accent);
+}
+
+input,
+button,
+.portal-btn {
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+    border: none;
+    font-family: 'JetBrains Mono', monospace;
+    box-sizing: border-box;
+}
+
+input {
+    border: 1px solid var(--input-border);
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+}
+
+button,
+.portal-btn {
+    background: var(--accent);
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--accent);
+    transition: all 0.3s ease;
+}
+
+button:hover,
+.portal-btn:hover {
+    box-shadow: 0 0 25px var(--accent);
+    transform: scale(1.05);
+}
+
+.btn-blue {
+    background: #00aaff;
+    box-shadow: 0 0 15px #00aaff;
+}
+
+.btn-purple {
+    background: #b44bff;
+    box-shadow: 0 0 15px #b44bff;
+}
+
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.password-wrapper input {
+    flex: 1;
+}
+
+.toggle-password {
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 6px;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--text-color);
+}
+
+.strength-meter {
+    height: 5px;
+    border-radius: 3px;
+    margin-top: 0.5rem;
+    transition: background 0.3s;
+}
+
+.strength-meter.weak {
+    background: red;
+}
+
+.strength-meter.medium {
+    background: orange;
+}
+
+.strength-meter.strong {
+    background: green;
+}
+
+.portal-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.links {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.inline-btn {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    margin-left: 0.5rem;
+    border-radius: 6px;
+    background: var(--accent);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 0.85rem;
+    box-shadow: 0 0 8px var(--accent);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.inline-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px var(--accent);
+}
+
+.inline-btn.portal {
+    background: linear-gradient(90deg, #00aaff, #b44bff);
+    box-shadow: 0 0 8px #00aaff, 0 0 8px #b44bff;
+}
+
+.inline-btn.portal:hover {
+    box-shadow: 0 0 12px #00aaff, 0 0 12px #b44bff;
+}

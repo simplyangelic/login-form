@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body class="theme-purple">
+    <button class="theme-toggle" id="themeToggle">🌙</button>
+    <div class="container">
+        <h2>Sign Up</h2>
+        <form>
+            <input type="text" placeholder="Username" required>
+            <input type="email" placeholder="Email" required>
+            <div class="password-wrapper">
+                <input type="password" placeholder="Password" id="signupPassword" required>
+                <span class="toggle-password" onclick="togglePassword('signupPassword')">👁</span>
+            </div>
+            <div class="strength-meter" id="strengthMeter"></div>
+            <div class="password-wrapper">
+                <input type="password" placeholder="Confirm Password" id="confirmPassword" required>
+                <span class="toggle-password" onclick="togglePassword('confirmPassword')">👁</span>
+            </div>
+            <button type="submit">Create Account</button>
+        </form>
+        <div class="links">
+            Already have an account?
+            <a href="signin.html" class="inline-btn">Sign In</a>
+            <br><br>
+            Go back to portal?
+            <a href="index.html" class="inline-btn portal">Portal</a>
+        </div>
+    </div>
+    <script src="src/script.js"></script>
+</body>
+</html>
